@@ -1,0 +1,10 @@
+# Base de Datos (AWS RDS MariaDB)
+db.host=YOUR_DB_HOST
+db.port=3306
+db.name=asidb
+db.user=YOUR_DB_USER
+db.password=YOUR_DB_PASSWORD
+
+# Gmail Service
+gmail.username=YOUR_GMAIL_ADDRESS
+gmail.password=YOUR_APP_PASSWORD
